@@ -1,2 +1,2 @@
 # thm-learninglog
-Logging progress and troubleshooting on TryHackMe for my own learning and documentation
+Process of completing TryHackMe rooms for my own learning and documentation. 
